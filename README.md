@@ -1,8 +1,8 @@
 # human-writing
 
-Скилл для LLM-агентов, который блокирует нейросетевые штампы, канцелярит и воду в момент генерации текста на русском и английском языках. Он работает со статьями, документацией, README, письмами, PR-описаниями и комментариями в коде, а также не даёт модели подменять живой язык трюками «хьюманайзеров».
+Скилл для LLM-агентов, который блокирует нейросетевые штампы, канцелярит и воду в момент генерации текста на русском и английском языках. Он задаёт правила для статей, документации, README, писем, PR-описаний и комментариев в коде и не даёт модели подменять живой язык трюками «хьюманайзеров».
 
-В корне лежит [SKILL.md](./SKILL.md) с основными правилами, в папке `references/` лежат три справочника: каталог из 45+ шаблонов ИИ, словарь замен русского канцелярита и разбор ловушек «хьюманайзеров» вместе с правилами для кода и документации.
+В корне находится [SKILL.md](./SKILL.md) с основными правилами, а в папке `references/` собраны справочники: каталог из 45+ шаблонов ИИ, словарь замен русского канцелярита и разбор ловушек «хьюманайзеров» с правилами для кода и документации.
 
 ## Установка
 
@@ -12,11 +12,11 @@
 npx skills add enqenqenqenqenq/human-writing
 ```
 
-Вручную для Antigravity: скопируйте `SKILL.md` и папку `references/` в `~/.gemini/config/skills/human-writing/` (на Windows это `%USERPROFILE%\.gemini\config\skills\human-writing\`) или в `.gemini/skills/human-writing/` внутри проекта.
+Для Antigravity скопируйте `SKILL.md` и папку `references/` в `~/.gemini/config/skills/human-writing/` (на Windows это `%USERPROFILE%\.gemini\config\skills\human-writing\`) или в `.gemini/skills/human-writing/` внутри проекта.
 
-Вручную для Claude: в Claude Code скопируйте `SKILL.md` и папку `references/` в `~/.claude/skills/human-writing/` или в `.claude/skills/human-writing/` внутри проекта. В Claude Desktop и веб-версии загрузите архив с `SKILL.md` и `references/` в разделе `Settings → Capabilities → Skills`.
+В Claude Code те же файлы положите в `~/.claude/skills/human-writing/` или `.claude/skills/human-writing/`. В Claude Desktop и веб-версии загрузите архив с `SKILL.md` и `references/` в разделе Settings → Capabilities → Skills.
 
-Вручную для ChatGPT: откройте раздел «Плагины» → «Навыки» и загрузите `SKILL.md` или архив с `SKILL.md` и `references/` с компьютера.
+В ChatGPT откройте раздел «Плагины» → «Навыки» и загрузите `SKILL.md` или архив с `SKILL.md` и `references/` с компьютера.
 
 ## Первоисточники
 
