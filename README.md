@@ -14,7 +14,9 @@ npx skills add enqenqenqenqenq/human-writing
 
 Вручную для Antigravity: скопируйте `SKILL.md` и папку `references/` в `~/.gemini/config/skills/human-writing/` (на Windows это `%USERPROFILE%\.gemini\config\skills\human-writing\`) или в `.gemini/skills/human-writing/` внутри проекта.
 
-Вручную для ChatGPT Desktop или веб-версии: откройте настройки проекта (`Projects`) или `Custom Instructions` и вставьте содержимое `SKILL.md`. Файлы из `references/` при необходимости можно прикрепить к проекту как справочные документы.
+Вручную для Claude: в Claude Code скопируйте `SKILL.md` и папку `references/` в `~/.claude/skills/human-writing/` или в `.claude/skills/human-writing/` внутри проекта. В Claude Desktop и веб-версии загрузите архив с `SKILL.md` и `references/` в разделе `Settings → Capabilities → Skills`.
+
+Вручную для ChatGPT Desktop или веб-версии: прикрепите `SKILL.md` и файлы из `references/` в чат или в раздел `Knowledge` при настройке своего GPT, а основные правила при необходимости вставьте в `Custom Instructions`.
 
 ## Первоисточники
 
