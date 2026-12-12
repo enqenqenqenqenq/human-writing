@@ -16,7 +16,7 @@ npx skills add enqenqenqenqenq/human-writing
 
 Вручную для Claude: в Claude Code скопируйте `SKILL.md` и папку `references/` в `~/.claude/skills/human-writing/` или в `.claude/skills/human-writing/` внутри проекта. В Claude Desktop и веб-версии загрузите архив с `SKILL.md` и `references/` в разделе `Settings → Capabilities → Skills`.
 
-Вручную для ChatGPT Desktop или веб-версии: прикрепите `SKILL.md` и файлы из `references/` в чат или в раздел `Knowledge` при настройке своего GPT, а основные правила при необходимости вставьте в `Custom Instructions`.
+Вручную для ChatGPT: откройте раздел «Плагины» → «Навыки» и загрузите `SKILL.md` или архив с `SKILL.md` и `references/` с компьютера.
 
 ## Первоисточники
 
